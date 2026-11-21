@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-obs-studio"
+tier = 2
+stability = "beta"
+language = "shell"
+description = "SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers."
+upstream = ["OBS"]
+
+[contract]
+provides = ["app-config:Studio", "mime-associations:Studio"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "shellcheck-clean scripts; config templates validated"
+next_mestone = "Per-desktop polish and theme sync"

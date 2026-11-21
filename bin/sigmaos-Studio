@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# sigmaos-Studio — SigmaOS defaults manager for the app.
+set -euo pipefail
+APP="OBS"; CFGDIR="Studio"
+cmd="${1:-status}"
+case "$cmd" in
+  install)  mkdir -p "$HOME/.config/$CFGDIR"; cp -r "$(dirname "$0")/../config/." "$HOME/.config/$CFGDIR/"; echo "installed SigmaOS defaults for $APP";;
+  status)   [ -d "$HOME/.config/$CFGDIR" ] && echo "$APP: configured" || echo "$APP: stock config";;
+  reset)    rm -rf "$HOME/.config/$CFGDIR"; echo "reset $APP to stock";;
+  open)     xdg-open "$(command -v $APP || command -v ${APP}bin || echo /usr/bin/$APP)" 2>/dev/null || echo "run: sigmaos-$CFGDIR install first";;
+  *) echo "usage: sigmaos-$CFG binstall|status|reset|open" >&2; exit 2;;
+esac

@@ -1,0 +1,2 @@
+Place SigmaOS default configuration files for OBS in this directory.
+They are installed to ~/.config/Studio by bin/sigmaos-Studio install.
