@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-bash -n bin/sigmaos-Studio
+cd "$(dirname "$0")"
+bash -n bin/sigmaos-obs-studio
 test -f COMPONENT.toml
 echo "OK"
