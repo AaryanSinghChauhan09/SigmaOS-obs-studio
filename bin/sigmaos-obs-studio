@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# sigmaos-obs-studio — SigmaOS defaults manager for obs.
+set -euo pipefail
+APP="obs"; CFGDIR="obs-studio"
+cmd="${1:-status}"
+case "$cmd" in
+  install)  mkdir -p "/home/aaryansinghchauhan/.config/obs-studio"; cp "$(dirname "$0")/../config/"* "/home/aaryansinghchauhan/.config/obs-studio/" 2>/dev/null; echo "installed SigmaOS defaults for $APP";;
+  status)   [ -e "/home/aaryansinghchauhan/.config/obs-studio" ] && echo "$APP: configured" || echo "$APP: stock config";;
+  reset)    rm -rf "/home/aaryansinghchauhan/.config/obs-studio"; echo "reset $APP to stock";;
+  open)     xdg-open "$(command -v $APP || echo /usr/bin/$APP)" 2>/dev/null || echo "install SigmaOS defaults first";;
+  *) echo "usage: sigmaos-obs-studio install|status|reset|open" >&2; exit 2;;
+esac
