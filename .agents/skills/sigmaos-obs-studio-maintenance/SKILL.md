@@ -1,6 +1,6 @@
 ---
 name: sigmaos-obs-studio-maintenance
-description: Maintain SigmaOS-obs-studio (system): SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers.
+description: "Maintain SigmaOS-obs-studio (system): SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers."
 ---
 
 # SigmaOS-obs-studio Maintenance & Parity Skill
