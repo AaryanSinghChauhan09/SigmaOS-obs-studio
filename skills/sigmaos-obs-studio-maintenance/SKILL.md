@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-obs-studio` code, tests, manifests, o
 | **Category** | Utilities |
 | **Language** | shell |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "app-config:Studio", "mime-associations:Studio" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** shellcheck-clean scripts; config templates validated
+- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ 2910a18; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
