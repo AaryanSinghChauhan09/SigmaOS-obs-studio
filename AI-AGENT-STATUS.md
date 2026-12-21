@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-obs-studio
 - **Description:** SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers.
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~85 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): document real surface honestly (2026-12-21)
+- **Last commit:** docs(wiki): replace boilerplate Home with honest component summary (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
