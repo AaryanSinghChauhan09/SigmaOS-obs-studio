@@ -3,7 +3,7 @@ name = "sigmaos-obs-studio"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS integration for OBS â defaults, config templates, MIME associations, and CLI helpers."
+description = "SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers."
 [[bin]]
 name = "sigmaos-obs-studio"
 path = "src/main.rs"
