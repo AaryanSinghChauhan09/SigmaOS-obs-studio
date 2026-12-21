@@ -4,7 +4,7 @@ SigmaOS integration for OBS — defaults, config templates, MIME associations, a
 
 ## Overview
 
-`SigmaOS-obs-studio` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-obs-studio` — SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
