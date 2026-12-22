@@ -6,7 +6,7 @@ SigmaOS integration for OBS — defaults, config templates, MIME associations, a
 
 SigmaOS-obs-studio is a SigmaOS component. **Language:** shell · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `app-config:Studio` `mime-associations:Studio`
+**Provides:** `app-config:Studio`, `mime-associations:Studio`
 
 **Depends on:** (none)
 
