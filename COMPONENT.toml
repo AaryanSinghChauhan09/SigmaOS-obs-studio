@@ -4,7 +4,7 @@ tier = 2
 stability = "beta"
 language = "shell"
 description = "SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers."
-upstream = ["OBS"]
+upstream = ["https://github.com/obsproject/obs-studio"]
 
 [contract]
 provides = ["app-config:Studio", "mime-associations:Studio"]
