@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "shell"
 description = "SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers."
+license = "GPL-3.0-or-later"
 upstream = ["https://github.com/obsproject/obs-studio"]
 
 [contract]

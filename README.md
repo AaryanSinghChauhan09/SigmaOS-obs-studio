@@ -15,10 +15,7 @@ components once they exist.
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+bash test.sh
 ```
 
 Part of the SigmaOS multi-repository component ecosystem.
