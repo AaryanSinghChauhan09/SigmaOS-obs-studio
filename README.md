@@ -28,5 +28,5 @@ Part of the SigmaOS multi-repository component ecosystem.
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-audio](https://github.com/AaryanSinghChauhan09/SigmaOS-audio) — audio stack
+- [SigmaOS-audio](https://github.com/AaryanSinghChauhan09/SigmaOS-audio) — Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
