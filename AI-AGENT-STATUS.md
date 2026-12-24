@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-obs-studio
-- **Description:** SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers.
+- **Description:** Integration for OBS — defaults, config templates, MIME associations, and CLI helpers.
 - **Implementation:** 2 shell script(s), ~85 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix stale build instructions and generated docs (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add Pop!_OS and Bodhi Linux parity benchmarks (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
