@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-obs-studio (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-obs-studio (system, Shell).
 ---
 
 # SigmaOS-obs-studio — Debian & Linux Mint Parity Skill
